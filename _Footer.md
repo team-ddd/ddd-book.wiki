@@ -1,2 +1,4 @@
-* [1章 知識をかみ砕く](https://github.com/team-ddd/ddd-book/wiki/1%E7%AB%A0-%E7%9F%A5%E8%AD%98%E3%82%92%E3%81%8B%E3%81%BF%E7%A0%95%E3%81%8F)
-* [6章 ドメインオブジェクトのライフサイクル](https://github.com/team-ddd/ddd-book/wiki/6%E7%AB%A0-%E3%83%89%E3%83%A1%E3%82%A4%E3%83%B3%E3%82%AA%E3%83%96%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E3%83%A9%E3%82%A4%E3%83%95%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB)
+* [Home](https://github.com/team-ddd/ddd-book/wiki)
+  * [1章 知識をかみ砕く](https://github.com/team-ddd/ddd-book/wiki/1%E7%AB%A0-%E7%9F%A5%E8%AD%98%E3%82%92%E3%81%8B%E3%81%BF%E7%A0%95%E3%81%8F)
+  * [2章 コミュニケーションと言語の使い方](https://github.com/team-ddd/ddd-book/wiki/2%E7%AB%A0%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%A8%E8%A8%80%E8%AA%9E%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
+  * [6章 ドメインオブジェクトのライフサイクル](https://github.com/team-ddd/ddd-book/wiki/6%E7%AB%A0-%E3%83%89%E3%83%A1%E3%82%A4%E3%83%B3%E3%82%AA%E3%83%96%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E3%83%A9%E3%82%A4%E3%83%95%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB)
