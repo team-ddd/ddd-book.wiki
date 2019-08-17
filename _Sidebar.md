@@ -7,4 +7,4 @@
   * [6章 ドメインオブジェクトのライフサイクル](https://github.com/team-ddd/ddd-book/wiki/6%E7%AB%A0-%E3%83%89%E3%83%A1%E3%82%A4%E3%83%B3%E3%82%AA%E3%83%96%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E3%83%A9%E3%82%A4%E3%83%95%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB)
   * [7章 言語を使用する：応用例](https://github.com/team-ddd/ddd-book/wiki/7%E7%AB%A0-%E8%A8%80%E8%AA%9E%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B%EF%BC%9A%E5%BF%9C%E7%94%A8%E4%BE%8B)
   * [8章 ブレイクスルー](https://github.com/team-ddd/ddd-book/wiki/8%E7%AB%A0-%E3%83%96%E3%83%AC%E3%82%A4%E3%82%AF%E3%82%B9%E3%83%AB%E3%83%BC)
-  * [9章 暗黙的な概念を明示的にする](https://github.com/team-ddd/ddd-book/wiki/9%E7%AB%A0-%E6%9A%97%E9%BB%99%E7%9A%84%E3%81%AA%E6%A6%82%E5%BF%B5%E3%82%92%E6%98%8E%E7%A4%BA%E7%9A%84%E3%81%AB%E3%81%99%E3%82%8B(
+  * [9章 暗黙的な概念を明示的にする](https://github.com/team-ddd/ddd-book/wiki/9%E7%AB%A0-%E6%9A%97%E9%BB%99%E7%9A%84%E3%81%AA%E6%A6%82%E5%BF%B5%E3%82%92%E6%98%8E%E7%A4%BA%E7%9A%84%E3%81%AB%E3%81%99%E3%82%8B)
